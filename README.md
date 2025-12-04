@@ -10,4 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: ACROSS-Team/github-action-python-setup@v1
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
 ```
