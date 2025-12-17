@@ -12,7 +12,7 @@ inputs:
     default: "0.5.7"
   ssh-private-key:
     description: "SSH private key for authentication"
-    required: true
+    required: false
 
 runs:
   using: "composite"
