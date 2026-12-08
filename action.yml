@@ -19,7 +19,6 @@ runs:
       with:
         version: ${{ inputs.uv-version }}
         enable-cache: true
-        cache-dependency-glob: "requirements/**.txt"
 
     - name: Set up Python
       uses: actions/setup-python@v5
